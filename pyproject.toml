@@ -1,0 +1,8 @@
+[project]
+name = "s4-uat-017-accessibility-issue-tracker-template"
+version = "0.1.0"
+description = "Import-ready accessibility issue tracking template and examples"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

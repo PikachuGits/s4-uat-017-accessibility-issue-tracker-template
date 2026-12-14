@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+*.env
+.coverage
+.无障碍问题登记与修复跟踪模板.ref/
